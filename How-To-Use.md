@@ -1,4 +1,4 @@
-## How to use the bot
+# How to use the bot
 
 The only requirement is to "link" your Discord account to your Steam account through the bot itself.
 
@@ -8,7 +8,7 @@ Keep in mind that privacy settings from your Steam account can prevent the bot o
 
 Also, if you are set to **invisible** the bot won't be able to obtain the required data, for more info refer to the section [Steam Activity](#steam-activity).
 
-### Linking
+# Linking
 
 There are 2 ways of linking your steam account:
 
@@ -33,7 +33,7 @@ If the URL contains **/profile/** like this:
 
 The Steam ID is **76561198170583259**, and you should follow [**Steam ID**](#steam-id) steps.
 
-#### Vanity URL
+## Vanity URL
 
 Use the slash command **/link vanity** to link your Steam account through your Steam vanity URL name.
 
@@ -47,7 +47,7 @@ If the vanity URL name specified was found, it will return your Steam Profile:
 
 ![shash_command_linked.png](src/HowToUse/link_vanity/shash_command_linked.png)
 
-#### Steam ID
+## Steam ID
 
 Use the slash command **/link steamid** to link your Steam account through your Steam vanity URL name.
 
@@ -60,7 +60,7 @@ If the Steam ID specified was found, it will return your Steam Profile:
 
 ![shash_command_linked.png](src/HowToUse/link_steamid/shash_command_linked.png)
 
-### Profile
+# Profile
 
 If the user is linked it will show the following:
 
@@ -70,20 +70,20 @@ If the user is found and is playing a game, it will display the following:
 
 ![slash_command.png](src/HowToUse/profile/slash_command_gaming.png)
 
-### Posting lobby links
+# Posting lobby links
 
 There are 2 commands to display a lobby:
 
 - [Lobby](#lobby)
 - [Shlink](#shlink)
 
-#### Lobby
+## Lobby
 
 Using the Slash command **/lobby** the bot will post the link to join to your open lobby.
 
 ![slash_command.png](src/HowToUse/lobby/slash_command.png)
 
-#### Shlink
+## Shlink
 
 Shlinks does the same as the [Lobby command](#lobby), but instead of displaying the Steam Lobby URL, it will display the link shortener URL.
 
@@ -93,28 +93,28 @@ On both instances links are clickable and functional.
 
 ![slash_command.png](src/HowToUse/shlink/slash_command.png)
 
-### Posting <u>OTHER</u> people profile or lobby
+# Posting <u>OTHER</u> people profile or lobby
 
 [Lobby](#lobby), [Shlink](#shlink) and [Profile](#profile) allow you to specify a user to display their information.  
 
-#### Lobby targeting
+## Lobby targeting
 ![slash_command_other.png](src/HowToUse/lobby/slash_command_other.png)
 
 ![slash_command_other_output.png](src/HowToUse/lobby/slash_command_other_output.png)
 
-#### Shlink targeting
+## Shlink targeting
 
 ![slash_command_other.png](src/HowToUse/shlink/slash_command_other.png)
 
 ![slash_command_other_output.png](src/HowToUse/shlink/slash_command_other_output.png)
 
-#### Profile targeting
+## Profile targeting
 
 ![slash_command_other.png](src/HowToUse/profile/slash_command_other.png)
 
 ![slash_command_other_output.png](src/HowToUse/profile/slash_command_other_output.png)
 
-### Steam Privacy Settings
+# Steam Privacy Settings
 
 For the bot to be able to check your Steam account activity, the Steam account privacy settings need to have the section `Game details` to **Public**.
 
@@ -126,7 +126,7 @@ Then select the **Privacy Settings** section, and change as shown.
 
 ![privacy_settings_menu.png](src/HowToUse/privacy_settings_menu.png)
 
-### Steam Activity
+# Steam Activity
 
 If the Steam account is set to invisible, when the bot checks your user it will display no activity.
 
