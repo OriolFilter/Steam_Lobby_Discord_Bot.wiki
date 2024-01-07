@@ -6,4 +6,4 @@ This bot allow you to post lobby links that are "clickable", so the idea is maki
 
 ### How to use
 
-For information on how to use, reffer to the [How To Use section](HowToUse)
+For information on how to use, reffer to the [How To Use section](How To Use)
