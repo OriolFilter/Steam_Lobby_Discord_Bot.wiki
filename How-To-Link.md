@@ -1,8 +1,8 @@
 # Requirements
 
-Privacy settings from your Steam account can prevent the bot of obtaining the required data, for more info refer to the section [Steam Privacy Settings](Privacy Settings#steam-privacy-settings).
+Privacy settings from your Steam account can prevent the bot of obtaining the required data, for more info refer to the section [Steam Privacy Settings](Privacy-Settings#steam-privacy-settings).
 
-Also, if you are set to **invisible** the bot won't be able to obtain the required data, for more info refer to the section [Steam Activity](Privacy Settings#steam-activity).
+Also, if you are set to **invisible** the bot won't be able to obtain the required data, for more info refer to the section [Steam Activity](Privacy-Settings#steam-activity).
 
 There are 2 ways of linking your steam account:
 

@@ -1,6 +1,6 @@
 # Previous Steps
 
-A Steam account must be linked, refer to the [How To Link Wiki section](How To Link) for a guide on this matter.
+A Steam account must be linked, refer to the [How To Link Wiki section](How-To-Link) for a guide on this matter.
 
 # Profile
 
