@@ -15,7 +15,7 @@ There are 2 ways of linking your steam account:
 - [Vanity URL](#vanity-url)
 - [Steam ID](#steam-id)
 
-Go to your **Steam profile page.
+Go to your **Steam profile page**.
 
 **Right click** on the background and select **copy URL**.
 
