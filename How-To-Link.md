@@ -4,6 +4,8 @@ Privacy settings from your Steam account can prevent the bot of obtaining the re
 
 Also, if you are set to **invisible** the bot won't be able to obtain the required data, for more info refer to the section [Steam Activity](Privacy-Settings#steam-activity).
 
+# Linking process
+
 There are 2 ways of linking your steam account:
 
 - [Vanity URL](#vanity-url)
