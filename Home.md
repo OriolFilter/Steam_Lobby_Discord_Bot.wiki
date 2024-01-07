@@ -13,5 +13,6 @@ For information on how to use this bot, refer to the [How To Use section](How-To
 The section [How To Link](How-To-Link) from the Wiki shares the steps to link your Steam account.
 
 You will be able to rewrite your account for a new one any time.
+# How to Unlink your Steam account
 
-[How to Unlink](How-To-Link#unlink)
+You can unlink your Steam account anytime, just follow the instructions on the section [How to Unlink](How-To-Link#unlink).
