@@ -37,7 +37,9 @@ On both instances links are clickable and functional.
 
 # Posting <u>OTHER</u> people profile or lobby
 
-[Lobby](#lobby), [Shlink](#shlink) and [Profile](#profile) allow you to specify a user to display their information.  
+[Lobby](#lobby), [Shlink](#shlink) and [Profile](#profile) allow you to specify a user to display their information.
+
+To use this function, you don't need to have a Steam account linked, yet the user that you are targeting requires one.
 
 ## Lobby targeting
 ![slash_command_other.png](src/HowToUse/lobby/slash_command_other.png)
