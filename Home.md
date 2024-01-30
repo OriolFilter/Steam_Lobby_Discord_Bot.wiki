@@ -26,7 +26,7 @@ Please specify your issue, and if possible specify your Discord ID (in numbers) 
 
 # I have an idea, how can it get reviewed and/or discussed
 
-Go to the [Issues](https://github.com/OriolFilter/Steam_Lobby_Discord_Bot/issues) page of this repository and create a new issue with the **Label** "question".
+Go to the [Issues](https://github.com/OriolFilter/Steam_Lobby_Discord_Bot/issues) page of this repository and create a new issue with the **Label** "feature request".
 
 
 
